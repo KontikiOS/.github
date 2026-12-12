@@ -21,3 +21,7 @@
 - Native apps (`kon-apps`), Rust SDK (`kon-sdk` / `KonSDK`), and optional Wayland compatibility (`kon-wayland`)
 - Optional self-hosted, manual-by-default library sync (`kon-sync` / `KonSync`) with zero cloud lock-in
 - Safe installation and recoverable updates (`konctl`) gated on verified full-device recovery infrastructure
+# Licensing
+
+The original organization profile text is licensed under CC-BY-SA-4.0; see
+[`LICENSE`](../LICENSE).
