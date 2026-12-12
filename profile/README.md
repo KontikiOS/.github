@@ -1,4 +1,4 @@
-# KontikiOS
+# KontikiOS - The device belongs to its owner, not its manufacturer.
 
 **KontikiOS** is an open-source effort to build a minimal, owner-controlled native **Debian GNU/Linux ARM64** operating system for the **ONYX BOOX Kon-Tiki 2** (`Kon_Tiki2`, Qualcomm SDM636, 7.8" `ED078KH4` E-Ink panel).
 
